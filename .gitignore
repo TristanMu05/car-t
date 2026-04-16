@@ -1,0 +1,5 @@
+data/processed/*
+notebooks/.ipynb_checkpoints/*
+data/raw/*
+future.md
+
