@@ -1,0 +1,61 @@
+cancer_type: OV
+display_name: "Ovarian Serous Cystadenocarcinoma"
+tcga_cohort: TCGA-OV
+xena_dataset: TCGA-OV.star_tpm.tsv
+xena_raw_filename: tcga_ov_expression.tsv.gz
+
+gtex_reference_tissues:
+  - "Ovary"
+  - "Fallopian Tube"
+  - "Uterus"
+  - "Vagina"
+  - "Cervix - Ectocervix"
+  - "Cervix - Endocervix"
+
+danger_tissues:
+  - "Heart - Left Ventricle"
+  - "Brain - Cortex"
+  - "Lung"
+  - "Liver"
+  - "Kidney - Cortex"
+  - "Kidney - Medulla"
+  - "Skin - Sun Exposed (Lower leg)"
+  - "Skin - Not Sun Exposed (Suprapubic)"
+
+danger_tpm_threshold: 10.0
+
+positive_targets:
+  - MUC16
+  - FOLR1
+  - MSLN
+  - TACSTD2
+  - CLDN6
+  - CLDN3
+  - L1CAM
+  - CD276
+
+negative_targets:
+  - EPCAM
+  - CD44
+  - CD47
+
+curated_surface_additions:
+  - CLDN6
+  - CLDN3
+  - CLDN4
+  - CLDN16
+  - CLDN18
+  - AMHR2
+  - FSHR
+  - TACSTD2
+  - L1CAM
+  - PTK7
+  - CEACAM6
+  - CEACAM5
+  - ITGB4
+  - ITGA6
+  - ICAM1
+  - NCAM1
+  - CXCR4
+
+depmap_lineage: ovary

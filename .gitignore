@@ -2,4 +2,7 @@ data/processed/*
 notebooks/.ipynb_checkpoints/*
 data/raw/*
 future.md
+q-n-a.md
+__pycache__
+.claude
 

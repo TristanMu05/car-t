@@ -1,0 +1,48 @@
+cancer_type: READ
+display_name: "Rectal Adenocarcinoma"
+tcga_cohort: TCGA-READ
+xena_dataset: TCGA-READ.star_tpm.tsv
+xena_raw_filename: tcga_read_expression.tsv.gz
+
+gtex_reference_tissues:
+  - "Colon - Sigmoid"
+  - "Colon - Transverse"
+  - "Small Intestine - Terminal Ileum"
+
+danger_tissues:
+  - "Heart - Left Ventricle"
+  - "Brain - Cortex"
+  - "Lung"
+  - "Liver"
+  - "Kidney - Cortex"
+  - "Kidney - Medulla"
+  - "Skin - Sun Exposed (Lower leg)"
+  - "Skin - Not Sun Exposed (Suprapubic)"
+
+danger_tpm_threshold: 10.0
+
+positive_targets:
+  - CEACAM5
+  - ERBB2
+  - GPA33
+  - GUCY2C
+  - MUC1
+
+negative_targets:
+  - EPCAM
+  - CD44
+  - CD47
+
+curated_surface_additions:
+  - CEACAM5
+  - CEACAM6
+  - GUCY2C
+  - GPA33
+  - MUC1
+  - ERBB2
+  - EGFR
+  - CLDN18
+  - TROP2
+  - CDH17
+
+depmap_lineage: colorectal

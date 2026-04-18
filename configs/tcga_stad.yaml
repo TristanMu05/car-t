@@ -1,0 +1,47 @@
+cancer_type: STAD
+display_name: "Stomach Adenocarcinoma"
+tcga_cohort: TCGA-STAD
+xena_dataset: TCGA-STAD.star_tpm.tsv
+xena_raw_filename: tcga_stad_expression.tsv.gz
+
+gtex_reference_tissues:
+  - "Stomach"
+  - "Esophagus - Mucosa"
+  - "Esophagus - Gastroesophageal Junction"
+
+danger_tissues:
+  - "Heart - Left Ventricle"
+  - "Brain - Cortex"
+  - "Lung"
+  - "Liver"
+  - "Kidney - Cortex"
+  - "Kidney - Medulla"
+  - "Skin - Sun Exposed (Lower leg)"
+  - "Skin - Not Sun Exposed (Suprapubic)"
+
+danger_tpm_threshold: 10.0
+
+positive_targets:
+  - CLDN18
+  - ERBB2
+  - MUC1
+  - CEACAM5
+  - FOLR1
+
+negative_targets:
+  - EPCAM
+  - CD44
+  - CD47
+
+curated_surface_additions:
+  - CLDN18
+  - CLDN4
+  - ERBB2
+  - MUC1
+  - CEACAM5
+  - CEACAM6
+  - EGFR
+  - CDH17
+  - MET
+
+depmap_lineage: gastric
